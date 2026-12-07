@@ -51,7 +51,7 @@ export function createViewer(box, { pixel = 0, capture = false } = {}) {
   new ResizeObserver(resize).observe(box);
   resize();
 
-  let world = null, radius = 1, angle0 = 0.35;
+  let world = null, radius = 1, angle0 = -0.55; // start a little left of the front: drawings are seen from the front
   const target = new THREE.Vector3();
 
   function show(bytes) {
@@ -79,7 +79,7 @@ export function createViewer(box, { pixel = 0, capture = false } = {}) {
     setLights(world.lights, t, true);
     if (state.idle) {
       const fit = (radius / Math.tan(THREE.MathUtils.degToRad(15))) * 1.15 * Math.max(1, 1.1 / camera.aspect);
-      const angle = (t - state.t0) * 0.35 + angle0, elev = world.meta.elev ?? 0.4;
+      const angle = (t - state.t0) * 0.25 + angle0, elev = world.meta.elev ?? 0.4;
       camera.position.set(Math.sin(angle) * fit, target.y + fit * elev, Math.cos(angle) * fit);
       camera.lookAt(target);
     } else controls.update();

@@ -10,6 +10,7 @@
     "drawing": "node tools/drawing.mjs",
     "scene": "node tools/build-scene.mjs",
     "examples": "node tools/make-examples.mjs",
+    "examples:read": "node tools/read-all.mjs",
     "build": "vite build",
     "test": "node tools/smoke-test.mjs"
   },

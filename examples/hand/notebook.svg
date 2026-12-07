@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640">
+  <!-- Hand-written test drawing on lined notebook paper, in colours a child
+       picks and a colour rule does not expect: a pink house with a green roof,
+       an orange autumn tree, a blue sky band across the top. -->
+  <defs>
+    <filter id="wax" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="13" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="10" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="1" seed="5" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.45" result="holes"/>
+      <feComposite in="d" in2="holes" operator="in"/>
+    </filter>
+    <pattern id="ruled" width="900" height="32" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="31" x2="900" y2="31" stroke="#9cc0e4" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="640" fill="#fcfbf7"/>
+  <rect width="900" height="640" fill="url(#ruled)"/>
+  <line x1="88" y1="0" x2="88" y2="640" stroke="#e59a9a" stroke-width="2"/>
+  <g filter="url(#wax)">
+    <!-- sky band, scribbled in sideways, uneven bottom edge -->
+    <path fill="#6fb6ec" d="M0 0 L900 0 L900 92 C780 104 690 80 560 98 C420 116 300 84 170 100 C100 108 40 96 0 104 Z"/>
+    <!-- sun in the corner, over the sky -->
+    <path fill="#ffd21f" d="M770 30 C810 20 850 50 846 90 C842 130 800 150 766 132 C730 114 732 40 770 30 Z"/>
+    <!-- pink house -->
+    <path fill="#f17fb6" d="M206 330 L420 324 L424 540 L210 546 Z"/>
+    <!-- green roof -->
+    <path fill="#3e9e3e" d="M180 336 L310 214 L446 328 Z"/>
+    <!-- light blue windows, brown door -->
+    <path fill="#8ed3f5" d="M236 370 L290 368 L292 418 L238 420 Z"/>
+    <path fill="#8ed3f5" d="M346 368 L398 366 L400 416 L348 418 Z"/>
+    <path fill="#7a4a26" d="M290 546 L290 462 L340 460 L342 544 Z"/>
+    <!-- orange autumn tree on a brown trunk -->
+    <path fill="#7a4a26" d="M650 380 L676 380 L680 560 L646 560 Z"/>
+    <path fill="#f28a1c" d="M560 300 C550 230 610 190 662 206 C720 180 790 230 774 300 C800 350 740 400 680 388 C620 410 548 360 560 300 Z"/>
+  </g>
+  <!-- black crayon outlines, gaps where the crayon skipped -->
+  <g filter="url(#wax)" fill="none" stroke="#25222a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M206 330 L420 324 L424 540 L210 546 Z"/>
+    <path d="M180 336 L310 214 L446 328"/>
+    <path d="M290 546 L290 462 L340 460 L342 544"/>
+    <path d="M560 300 C550 230 610 190 662 206 C720 180 790 230 774 300 C800 350 740 400 680 388 C620 410 548 360 560 300"/>
+  </g>
+</svg>

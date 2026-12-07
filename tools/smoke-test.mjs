@@ -20,4 +20,11 @@ const scene = buildDrawingScene({ ...a, regions, palette: makePalette(regions, a
 const { bytes, surfels } = bakeWorld(scene, { h: 0.045 });
 assert.equal(new DataView(bytes.buffer).getUint32(0, true), 0x31445350, "world file starts with PSD1");
 assert.ok(surfels > 5000, `island has surfels (${surfels})`);
+// the hand-written test drawings that read: a house drawn as a blue felt-tip
+// outline, and a pink house with a green roof on notebook paper
+for (const name of ["felt", "notebook"]) {
+  const b = analyze(decodePng(fs.readFileSync(`examples/drawings/${name}.png`)));
+  const ks = b.regions.map((r) => r.kind);
+  assert.ok(ks.includes("wall") && ks.includes("roof"), `${name}: expected a wall with a roof, got ${ks}`);
+}
 console.log(`ok: ${a.regions.length} regions (${[...kinds].join(", ")}), ${surfels} surfels`);

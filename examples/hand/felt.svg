@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640">
+  <!-- Hand-written test drawing: blue felt tip, outlines only, nothing filled
+       except a quick red scribble on the roof and green zigzags for grass. -->
+  <defs>
+    <filter id="hand" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="4"/>
+      <feDisplacementMap in="SourceGraphic" scale="9"/>
+    </filter>
+  </defs>
+  <rect width="900" height="640" fill="#fbfaf6"/>
+  <g filter="url(#hand)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- sun, outline and rays -->
+    <g stroke="#e8a317" stroke-width="7">
+      <circle cx="760" cy="110" r="52"/>
+      <path d="M760 30 L762 5 M835 70 L862 52 M842 128 L872 136 M690 64 L668 44 M700 160 L676 182 M772 190 L776 214"/>
+    </g>
+    <!-- house: square walls, triangle roof, door, window -->
+    <g stroke="#2648c4" stroke-width="7">
+      <path d="M232 300 L236 512 L470 516 L466 298 Z"/>
+      <path d="M210 304 L352 172 L492 300"/>
+      <path d="M318 514 L316 420 L372 418 L376 514"/>
+      <path d="M396 342 L448 340 L450 390 L398 392 Z M422 340 L424 392 M396 366 L450 364"/>
+    </g>
+    <!-- roof scribble: red, back and forth, leaving gaps -->
+    <path stroke="#d9302b" stroke-width="9" d="M260 288 L350 196 L300 290 L352 214 L340 292 L372 214 L392 290 L380 222 L440 290 L400 240 L462 292"/>
+    <!-- flower and grass zigzags -->
+    <g stroke="#2a9d3a" stroke-width="6">
+      <path d="M40 590 L60 552 L80 592 L100 548 L122 594 L140 552 L162 590 L184 550 L204 592 L226 552 L248 594 L270 550 L292 590 L316 552 L338 594 L360 552 L384 590 L408 550 L430 592 L452 552 L476 594 L500 550 L522 590 L546 552 L570 592 L594 548 L616 590 L640 552 L662 594 L686 550 L708 590 L732 552 L756 594 L780 550 L804 590 L830 552 L856 592"/>
+      <path d="M640 548 L646 430"/>
+    </g>
+    <g stroke="#c2338a" stroke-width="7">
+      <circle cx="646" cy="410" r="20"/>
+      <path d="M646 390 C630 350 668 350 650 390 M666 410 C706 396 706 430 666 414 M646 430 C632 470 664 470 650 430 M626 410 C590 394 590 430 626 414"/>
+    </g>
+  </g>
+</svg>

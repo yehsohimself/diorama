@@ -12,7 +12,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="./assets/index-DT4P9BjD.js"></script>
+  <script type="module" crossorigin src="./assets/index-DjRdrFy2.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-BNszplmf.css">
 </head>
 <body>
@@ -35,8 +35,8 @@
   <div class="grid how">
     <div><b>1 · Flatten</b><p>It finds the sheet on the table, straightens it and evens out the light.</p></div>
     <div><b>2 · Colours</b><p>The crayon colours are reduced to at most eight groups. The paper is one of them.</p></div>
-    <div><b>3 · Shapes</b><p>Each patch of one colour is a shape. Blue is water, green grass or a tree, brown and red walls and roofs, dark lines become dark edges.</p></div>
-    <div><b>4 · Depth</b><p>Each shape rises out of the paper by its kind and is drawn in the drawing's own palette by a pixel-art splat renderer.</p></div>
+    <div><b>3 · Shapes</b><p>Each patch of one colour is a shape; paper closed in by an outline is one too. Shape comes before colour: a triangle on a block is a roof, a blob on a stick a tree. Otherwise blue is water, green grass, brown a wall.</p></div>
+    <div><b>4 · Depth</b><p>Houses are drawn from the front, so a house becomes its front view pushed back: the roof goes on top, the windows stay on the face. Everything else rises out of the paper by its kind, in the drawing's own palette.</p></div>
   </div>
 
   <h2>Try it on your computer</h2>
@@ -50,9 +50,9 @@
 
   <h2>Known limits</h2>
   <ul class="limits">
-    <li>Kinds come from colour only. A blue car becomes a pond; a brown dog becomes a wall.</li>
-    <li>Drawings made of lines with little colour (stick figures) come out as low ridges, hard to read.</li>
-    <li>Tried only on made-up drawings, not on photos of real children's drawings yet.</li>
+    <li>Not yet tried on a real child's drawing. The nine examples are made up: five drawn by a script, four written by hand as SVG to break the rules the reader relies on.</li>
+    <li>Of those four, felt tip reads; notebook reads but for its tree; pencil reads half (no roof); the dog comes out as a flat brown cushion.</li>
+    <li>Kinds come from a few shape and colour rules. A blue car still becomes a pond, and stick figures stay low ridges.</li>
     <li>Your photo is processed in this page and never uploaded. Baking took about 5 seconds on the laptop it was tested on; phones are untested.</li>
   </ul>
 

@@ -6,15 +6,23 @@
     "regions": [
       {
         "kind": "sun",
-        "color": "#ffd321"
+        "color": "#fad64c"
       },
       {
         "kind": "line",
         "color": "#352c2d"
       },
       {
+        "kind": "sun",
+        "color": "#fad64c"
+      },
+      {
         "kind": "roof",
         "color": "#eb3d30"
+      },
+      {
+        "kind": "sun",
+        "color": "#fad64c"
       },
       {
         "kind": "line",
@@ -26,7 +34,7 @@
       },
       {
         "kind": "wall",
-        "color": "#a0643f"
+        "color": "#a16540"
       },
       {
         "kind": "line",
@@ -38,11 +46,11 @@
       },
       {
         "kind": "window",
-        "color": "#2e80dd"
+        "color": "#2e81e0"
       },
       {
         "kind": "trunk",
-        "color": "#a0643f"
+        "color": "#a16540"
       },
       {
         "kind": "line",
@@ -54,7 +62,11 @@
       },
       {
         "kind": "grass",
-        "color": "#61c053"
+        "color": "#63c455"
+      },
+      {
+        "kind": "line",
+        "color": "#fad64c"
       },
       {
         "kind": "line",
@@ -62,7 +74,7 @@
       },
       {
         "kind": "water",
-        "color": "#2e80dd"
+        "color": "#2e81e0"
       }
     ]
   },
@@ -73,67 +85,83 @@
     "regions": [
       {
         "kind": "line",
-        "color": "#23222e"
+        "color": "#3f3a43"
       },
       {
         "kind": "line",
-        "color": "#23222e"
+        "color": "#3f3a43"
       },
       {
         "kind": "roof",
-        "color": "#8241a8"
+        "color": "#7f48ae"
       },
       {
         "kind": "roof",
-        "color": "#8241a8"
+        "color": "#7f48ae"
       },
       {
         "kind": "line",
-        "color": "#23222e"
+        "color": "#3f3a43"
       },
       {
         "kind": "wall",
-        "color": "#837f90"
+        "color": "#9491a0"
       },
       {
         "kind": "wall",
-        "color": "#837f90"
+        "color": "#9491a0"
       },
       {
         "kind": "wall",
-        "color": "#837f90"
+        "color": "#9491a0"
       },
       {
         "kind": "line",
-        "color": "#23222e"
+        "color": "#3f3a43"
       },
       {
         "kind": "line",
-        "color": "#23222e"
-      },
-      {
-        "kind": "line",
-        "color": "#23222e"
+        "color": "#3f3a43"
       },
       {
         "kind": "wall",
-        "color": "#9e9dae"
+        "color": "#bebdc9"
       },
       {
         "kind": "line",
-        "color": "#23222e"
+        "color": "#3f3a43"
       },
       {
         "kind": "line",
-        "color": "#23222e"
+        "color": "#3f3a43"
+      },
+      {
+        "kind": "line",
+        "color": "#3f3a43"
+      },
+      {
+        "kind": "wall",
+        "color": "#bebdc9"
+      },
+      {
+        "kind": "wall",
+        "color": "#bebdc9"
       },
       {
         "kind": "water",
-        "color": "#3282e6"
+        "color": "#48b7ff"
       },
       {
         "kind": "grass",
-        "color": "#61c053"
+        "color": "#79ef63"
+      },
+      {
+        "kind": "grass",
+        "color": "#79ef63"
+      },
+      {
+        "kind": "grass",
+        "color": "#95ff74"
       }
     ]
   },
@@ -144,11 +172,11 @@
     "regions": [
       {
         "kind": "grass",
-        "color": "#65b140"
+        "color": "#65b141"
       },
       {
         "kind": "line",
-        "color": "#272b27"
+        "color": "#272b28"
       },
       {
         "kind": "tree",
@@ -156,23 +184,19 @@
       },
       {
         "kind": "line",
-        "color": "#272b27"
+        "color": "#272b28"
       },
       {
         "kind": "line",
-        "color": "#272b27"
+        "color": "#272b28"
       },
       {
         "kind": "water",
-        "color": "#2062a9"
+        "color": "#2062aa"
       },
       {
         "kind": "line",
-        "color": "#272b27"
-      },
-      {
-        "kind": "line",
-        "color": "#272b27"
+        "color": "#272b28"
       },
       {
         "kind": "roof",
@@ -180,7 +204,7 @@
       },
       {
         "kind": "line",
-        "color": "#272b27"
+        "color": "#272b28"
       },
       {
         "kind": "tree",
@@ -195,67 +219,83 @@
     "regions": [
       {
         "kind": "line",
-        "color": "#3f3c45"
+        "color": "#3f3d46"
       },
       {
         "kind": "line",
-        "color": "#3f3c45"
+        "color": "#3f3d46"
       },
       {
         "kind": "line",
-        "color": "#3f3c45"
+        "color": "#3f3d46"
+      },
+      {
+        "kind": "wall",
+        "color": "#df8ebb"
+      },
+      {
+        "kind": "line",
+        "color": "#eaae00"
       },
       {
         "kind": "sun",
         "color": "#ffc504"
+      },
+      {
+        "kind": "sun",
+        "color": "#ffc504"
+      },
+      {
+        "kind": "line",
+        "color": "#74b500"
       },
       {
         "kind": "sticker",
-        "color": "#e18abb"
+        "color": "#76154f"
       },
       {
-        "kind": "sun",
-        "color": "#eaad00"
-      },
-      {
-        "kind": "sun",
-        "color": "#ffc504"
+        "kind": "roof",
+        "color": "#76154f"
       },
       {
         "kind": "line",
-        "color": "#3f3c45"
+        "color": "#74b500"
       },
       {
         "kind": "line",
-        "color": "#3f3c45"
+        "color": "#3f3d46"
       },
       {
         "kind": "line",
-        "color": "#3f3c45"
+        "color": "#3f3d46"
       },
       {
         "kind": "line",
-        "color": "#3f3c45"
+        "color": "#3f3d46"
       },
       {
         "kind": "line",
-        "color": "#3f3c45"
+        "color": "#3f3d46"
       },
       {
         "kind": "line",
-        "color": "#3f3c45"
+        "color": "#3f3d46"
       },
       {
         "kind": "grass",
-        "color": "#64c556"
+        "color": "#66c758"
       },
       {
         "kind": "grass",
-        "color": "#64c556"
+        "color": "#66c758"
       },
       {
         "kind": "grass",
-        "color": "#64c556"
+        "color": "#66c758"
+      },
+      {
+        "kind": "line",
+        "color": "#74b500"
       }
     ]
   },
@@ -265,84 +305,296 @@
     "scene": true,
     "regions": [
       {
-        "kind": "roof",
-        "color": "#f7b92f"
+        "kind": "sun",
+        "color": "#ffc231"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
+        "color": "#483839"
       },
       {
         "kind": "roof",
-        "color": "#8441aa"
+        "color": "#803fa6"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
+        "color": "#483839"
       },
       {
         "kind": "roof",
-        "color": "#ea4d31"
+        "color": "#de3435"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
+        "color": "#483839"
       },
       {
         "kind": "roof",
-        "color": "#ea4d31"
+        "color": "#ca7446"
       },
       {
         "kind": "wall",
-        "color": "#f7b92f"
+        "color": "#ffc231"
       },
       {
         "kind": "wall",
-        "color": "#b4683d"
+        "color": "#ca7446"
       },
       {
         "kind": "wall",
-        "color": "#b4683d"
+        "color": "#ca7446"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
-      },
-      {
-        "kind": "path",
-        "color": "#8f909e"
+        "color": "#483839"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
+        "color": "#483839"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
+        "color": "#483839"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
+        "color": "#483839"
+      },
+      {
+        "kind": "sun",
+        "color": "#eeec74"
+      },
+      {
+        "kind": "sun",
+        "color": "#eeec74"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
+        "color": "#483839"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
+        "color": "#483839"
+      },
+      {
+        "kind": "line",
+        "color": "#483839"
       },
       {
         "kind": "grass",
-        "color": "#60b84e"
+        "color": "#efffa2"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
+        "color": "#483839"
+      },
+      {
+        "kind": "sun",
+        "color": "#eeec74"
+      },
+      {
+        "kind": "sun",
+        "color": "#eeec74"
+      }
+    ]
+  },
+  {
+    "name": "dog",
+    "label": "dog",
+    "scene": true,
+    "regions": [
+      {
+        "kind": "sky",
+        "color": "#8ac6fb"
+      },
+      {
+        "kind": "water",
+        "color": "#4faedf"
+      },
+      {
+        "kind": "water",
+        "color": "#4faedf"
+      },
+      {
+        "kind": "sticker",
+        "color": "#ba9672"
+      },
+      {
+        "kind": "sticker",
+        "color": "#854602"
+      },
+      {
+        "kind": "roof",
+        "color": "#f99b96"
+      },
+      {
+        "kind": "grass",
+        "color": "#90d887"
+      },
+      {
+        "kind": "water",
+        "color": "#4faedf"
+      }
+    ]
+  },
+  {
+    "name": "felt",
+    "label": "felt",
+    "scene": true,
+    "regions": [
+      {
+        "kind": "line",
+        "color": "#607ce5"
       },
       {
         "kind": "line",
-        "color": "#3e3234"
+        "color": "#c3ced1"
+      },
+      {
+        "kind": "roof",
+        "color": "#f55a51"
+      },
+      {
+        "kind": "roof",
+        "color": "#c3ced1"
+      },
+      {
+        "kind": "line",
+        "color": "#607ce5"
+      },
+      {
+        "kind": "roof",
+        "color": "#c3ced1"
+      },
+      {
+        "kind": "window",
+        "color": "#607ce5"
+      },
+      {
+        "kind": "tree",
+        "color": "#d65fa9"
+      },
+      {
+        "kind": "window",
+        "color": "#607ce5"
+      },
+      {
+        "kind": "trunk",
+        "color": "#c3ced1"
+      },
+      {
+        "kind": "line",
+        "color": "#60c46e"
+      },
+      {
+        "kind": "sticker",
+        "color": "#c3ced1"
+      },
+      {
+        "kind": "line",
+        "color": "#60c46e"
+      },
+      {
+        "kind": "line",
+        "color": "#60c46e"
+      },
+      {
+        "kind": "wall",
+        "color": "#f7f7f7"
+      }
+    ]
+  },
+  {
+    "name": "notebook",
+    "label": "notebook",
+    "scene": true,
+    "regions": [
+      {
+        "kind": "sky",
+        "color": "#0075ef"
+      },
+      {
+        "kind": "sun",
+        "color": "#fedf61"
+      },
+      {
+        "kind": "water",
+        "color": "#78b8e2"
+      },
+      {
+        "kind": "line",
+        "color": "#a99487"
+      },
+      {
+        "kind": "roof",
+        "color": "#feb462"
+      },
+      {
+        "kind": "line",
+        "color": "#a99487"
+      },
+      {
+        "kind": "roof",
+        "color": "#a2d6a1"
+      },
+      {
+        "kind": "wall",
+        "color": "#a99487"
+      },
+      {
+        "kind": "wall",
+        "color": "#ff3e9c"
+      },
+      {
+        "kind": "window",
+        "color": "#78b8e2"
+      },
+      {
+        "kind": "window",
+        "color": "#78b8e2"
+      }
+    ]
+  },
+  {
+    "name": "pencil",
+    "label": "pencil",
+    "scene": true,
+    "regions": [
+      {
+        "kind": "tree",
+        "color": "#56b759"
+      },
+      {
+        "kind": "line",
+        "color": "#c6c2bd"
+      },
+      {
+        "kind": "roof",
+        "color": "#c6c2bd"
+      },
+      {
+        "kind": "wall",
+        "color": "#dbe271"
+      },
+      {
+        "kind": "wall",
+        "color": "#c6c2bd"
+      },
+      {
+        "kind": "water",
+        "color": "#5da2ff"
+      },
+      {
+        "kind": "grass",
+        "color": "#56b759"
+      },
+      {
+        "kind": "sun",
+        "color": "#dbe271"
+      },
+      {
+        "kind": "sun",
+        "color": "#dbe271"
       }
     ]
   }

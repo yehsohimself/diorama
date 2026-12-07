@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640">
+  <!-- Hand-written test drawing: the subject is an animal, not a place. A big
+       brown dog with a red ball on a strip of grass, sky and clouds above.
+       Brown is the colour the reader takes for walls. -->
+  <defs>
+    <filter id="wax" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="21" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="11" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="1" seed="8" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.4" result="holes"/>
+      <feComposite in="d" in2="holes" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="900" height="640" fill="#faf8f2"/>
+  <g filter="url(#wax)">
+    <!-- sky with two white-ish clouds left unfilled -->
+    <path fill="#5aa7e6" fill-rule="evenodd" d="M0 0 L900 0 L900 150 C700 168 520 140 330 160 C200 172 90 150 0 162 Z
+      M170 60 C180 30 240 30 250 56 C290 46 310 90 270 104 C240 120 180 112 166 96 C130 96 136 58 170 60 Z
+      M600 40 C620 14 680 20 684 46 C720 44 730 86 694 92 C660 104 610 98 600 80 C570 76 572 44 600 40 Z"/>
+    <!-- grass strip -->
+    <path fill="#55b04a" d="M0 520 C180 506 360 530 560 512 C720 500 830 514 900 508 L900 640 L0 640 Z"/>
+    <!-- dog: body, head, ears, four legs, tail -->
+    <path fill="#8b5a2b" d="M260 330 C270 290 480 286 520 316 C548 340 540 400 500 412 C420 430 300 428 270 404 C240 384 248 350 260 330 Z"/>
+    <path fill="#8b5a2b" d="M500 300 C490 240 560 210 610 232 C650 252 650 310 616 332 C580 350 510 340 500 300 Z"/>
+    <path fill="#5e3a1a" d="M512 250 C490 250 478 300 500 312 C512 290 520 270 512 250 Z"/>
+    <path fill="#8b5a2b" d="M286 404 L282 520 L312 520 L316 410 Z M340 414 L338 522 L366 522 L370 418 Z M440 418 L440 520 L468 520 L470 416 Z M486 410 L492 516 L520 514 L512 404 Z"/>
+    <path fill="#8b5a2b" d="M262 340 C220 320 210 280 226 250 C236 290 250 300 272 316 Z"/>
+    <!-- red ball -->
+    <path fill="#e0352b" d="M660 470 C660 440 700 430 718 450 C736 470 724 506 694 508 C668 510 660 494 660 470 Z"/>
+  </g>
+  <g filter="url(#wax)" fill="none" stroke="#231f24" stroke-width="5" stroke-linecap="round">
+    <circle cx="588" cy="272" r="6" fill="#231f24"/>
+    <path d="M622 300 C630 306 636 300 640 292"/>
+  </g>
+</svg>

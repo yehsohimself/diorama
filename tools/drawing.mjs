@@ -18,7 +18,7 @@ const [file, nameArg] = process.argv.slice(2);
 if (!file) { console.error("usage: npm run drawing <photo.png> [name]"); process.exit(1); }
 const name = (nameArg || path.basename(file, path.extname(file))).toLowerCase().replace(/[^a-z0-9_-]/g, "-");
 
-const started = Date.now();
+// time from process start, so the figure printed is the wait you had
 const img = decodePng(fs.readFileSync(file));
 const a = analyze(img);
 const cells = a.width * a.height;
@@ -30,7 +30,7 @@ const rows = regions.map((r, k) => `    { kind: ${JSON.stringify(r.kind).padEnd(
 fs.writeFileSync(`scenes/${name}.js`, `// Scene for ${path.basename(file)}, written by tools/drawing.mjs. Edit freely, then: npm run scene ${name}
 //
 // Each region is one shape the child drew, read from the photo. Change a
-// region's kind (${["water", "grass", "tree", "trunk", "wall", "roof", "window", "sun", "sticker", "line"].join(", ")}) or its height to
+// region's kind (${["water", "sky", "grass", "tree", "trunk", "wall", "roof", "window", "sun", "sticker", "line"].join(", ")}) or its height to
 // change how it rises out of the paper. Heights are in world units: the sheet
 // is ${"2.6"} units along its long side. The palette is taken from the drawing.
 
@@ -70,6 +70,6 @@ fs.writeFileSync(`scenes/${name}.regions.png`, encodePng({ width: W * 2, height:
 
 const count = {};
 for (const r of regions) count[r.kind] = (count[r.kind] || 0) + 1;
-console.log(`${name}: ${a.groups.length} colour groups, ${regions.length} regions (${Object.entries(count).map(([k, v]) => `${v} ${k}`).join(", ")}), ${((Date.now() - started) / 1000).toFixed(1)} s`);
+console.log(`${name}: ${a.groups.length} colour groups, ${regions.length} regions (${Object.entries(count).map(([k, v]) => `${v} ${k}`).join(", ")}), ${(performance.now() / 1000).toFixed(1)} s`);
 console.log(`  wrote scenes/${name}.js and scenes/${name}.regions.png`);
 console.log(`  next: npm run scene ${name}`);

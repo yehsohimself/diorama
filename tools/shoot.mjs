@@ -44,7 +44,7 @@ if (mode === "frames") {
     const n = Number(process.env.FRAMES || 48);
     await page.evaluate(() => window.diorama.renderAt(0)); // warm up: the first frame is empty
     for (let i = 0; i < n; i++) {
-      await page.evaluate((t) => window.diorama.renderAt(t), (i / n) * ((Math.PI * 2) / 0.35));
+      await page.evaluate((t) => window.diorama.renderAt(t), (i / n) * ((Math.PI * 2) / 0.25));
       await page.locator("#view canvas").screenshot({ path: `${dir}/${String(i).padStart(3, "0")}.png` });
     }
     await page.close();

@@ -8,8 +8,8 @@ const capture = params.has("capture");
 const $ = (id) => document.getElementById(id);
 const viewer = createViewer($("view"), { capture, pixel: Number(params.get("px")) || 0 });
 const status = (t) => ($("status").textContent = t || "");
-const NAMES = { house: "House", lake: "Lake", street: "Street", castle: "Castle", scribble: "Scribble" };
-const NOTES = { scribble: "hard case" };
+const NAMES = { house: "House", lake: "Lake", street: "Street", castle: "Castle", scribble: "Scribble", felt: "Felt tip", notebook: "Notebook", pencil: "Pencil", dog: "Dog" };
+const NOTES = { scribble: "fails", pencil: "half read", dog: "flat" };
 
 function legend(regions = []) {
   const seen = new Map();
@@ -57,7 +57,7 @@ $("file").addEventListener("change", () => {
 });
 
 models = await fetch("models/models.json").then((r) => r.json()).catch(() => []);
-const order = ["house", "lake", "street", "castle", "scribble"].filter((n) => models.some((m) => m.name === n));
+const order = ["house", "felt", "street", "notebook", "lake", "castle", "pencil", "dog", "scribble"].filter((n) => models.some((m) => m.name === n));
 for (const m of models) if (!order.includes(m.name)) order.push(m.name);
 $("picks").prepend(...order.map((name) => {
   const b = document.createElement("button");

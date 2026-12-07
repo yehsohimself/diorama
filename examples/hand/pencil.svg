@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640">
+  <!-- Hand-written test drawing: grey pencil outlines, coloured pencil hatching
+       that covers about half of each shape, the way a tired hand fills in. -->
+  <defs>
+    <filter id="hand" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="9"/>
+      <feDisplacementMap in="SourceGraphic" scale="7"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="2" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.5" result="holes"/>
+      <feComposite in="SourceGraphic" in2="holes" operator="in"/>
+    </filter>
+    <!-- pencil hatching: white strokes in a mask, about 55% cover -->
+    <pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="5.5" x2="11" y2="5.5" stroke="#fff" stroke-width="6"/>
+    </pattern>
+    <mask id="strokes"><rect width="900" height="640" fill="url(#hatch)"/></mask>
+  </defs>
+  <rect width="900" height="640" fill="#f7f4ec"/>
+  <!-- hatching: each fill is a hatch pattern clipped to a hand-drawn shape -->
+  <g filter="url(#hand)">
+    <g filter="url(#grain)" mask="url(#strokes)" opacity="0.9">
+      <!-- pond -->
+      <path fill="#3d7fd6" d="M90 470 C100 420 230 400 300 430 C360 456 340 540 250 552 C160 562 80 520 90 470 Z"/>
+      <!-- grass band along the bottom, hatched -->
+      <path fill="#4caf3f" d="M0 590 C200 574 420 600 640 580 C760 572 860 586 900 584 L900 640 L0 640 Z"/>
+      <!-- tree crown: loose round scribble -->
+      <path fill="#2f8f3a" d="M600 250 C560 180 640 120 700 150 C760 110 840 170 810 240 C850 300 780 350 720 330 C670 360 590 320 600 250 Z"/>
+      <!-- trunk -->
+      <path fill="#8a5a33" d="M694 330 L716 330 L720 470 L690 470 Z"/>
+      <!-- house walls: yellow, lightly coloured -->
+      <path fill="#f2c230" opacity="0.8" d="M380 300 L560 296 L564 460 L384 464 Z"/>
+      <!-- roof: brown -->
+      <path fill="#9a4a2a" d="M364 304 L470 214 L578 300 Z"/>
+      <!-- door -->
+      <path fill="#6b3a20" d="M450 462 L450 396 L494 396 L494 462 Z"/>
+    </g>
+    <!-- pencil outlines over everything -->
+    <g fill="none" stroke="#5b5a5e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+      <path d="M90 470 C100 420 230 400 300 430 C360 456 340 540 250 552 C160 562 80 520 90 470 Z"/>
+      <path d="M600 250 C560 180 640 120 700 150 C760 110 840 170 810 240 C850 300 780 350 720 330 C670 360 590 320 600 250 Z"/>
+      <path d="M694 330 L690 470 M716 330 L720 470"/>
+      <path d="M380 300 L560 296 L564 460 L384 464 Z M364 304 L470 214 L578 300"/>
+      <path d="M450 462 L450 396 L494 396 L494 462"/>
+      <path d="M0 590 C200 574 420 600 640 580 C760 572 860 586 900 584"/>
+    </g>
+  </g>
+</svg>
