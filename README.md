@@ -20,7 +20,7 @@ Children's drawings end up on the fridge. The apps that bring them to life eithe
 
 ## Try it
 
-1. `git clone <this repo> && cd diorama && npm install` (Node 20 or newer)
+1. In a terminal, inside a downloaded or cloned copy of this repository: `npm install` (Node 20 or newer)
 2. `npm run drawing examples/drawings/house.png house` reads the photo and writes `scenes/house.js` and `scenes/house.regions.png`
 3. `npm run scene house` bakes it into `public/models/house.dio` (a few seconds)
 4. `npm run dev` and open the address it prints; pick **house**, drag to turn

@@ -1,6 +1,0 @@
-{
-  "ad": "diorama",
-  "aciklama": "Photograph a child's drawing and orbit it as a pixel-art island. Shapes and colours stay the child's own; no image model redraws them.",
-  "konular": ["pixel-art", "gaussian-splatting", "creative-coding", "kids-drawings", "threejs", "image-segmentation"],
-  "anasayfa": ""
-}

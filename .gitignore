@@ -2,3 +2,9 @@ node_modules/
 .shots/
 .upstream/
 .DS_Store
+
+# Working notes for the maintainer, not part of the product
+_sablon/
+URUN.md
+yayin.json
+demo.json
