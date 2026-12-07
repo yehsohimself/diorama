@@ -1,0 +1,37 @@
+// Scene for lake.png, written by tools/drawing.mjs. Edit freely, then: npm run scene lake
+//
+// Each region is one shape the child drew, read from the photo. Change a
+// region's kind (water, grass, tree, trunk, wall, roof, window, sun, sticker, line) or its height to
+// change how it rises out of the paper. Heights are in world units: the sheet
+// is 2.6 units along its long side. The palette is taken from the drawing.
+
+import { buildDrawingScene } from "../src/scene.js";
+import { unpackLabels } from "../src/analyze.js";
+
+export const label = "lake";
+
+export const drawing = {
+  width: 200,
+  height: 139,
+  paper: "#f5f2eb",
+  regions: [
+    { kind: "grass"  , color: "#65b140", height:  0.03, area: 17886, near: [2, 5, 10] }, // 1
+    { kind: "line"   , color: "#272b27", height:  0.05, area:   253, near: [] }, // 2
+    { kind: "tree"   , color: "#246a26", height:  0.56, area:   675, near: [0] }, // 3
+    { kind: "line"   , color: "#272b27", height:  0.05, area:    31, near: [] }, // 4
+    { kind: "line"   , color: "#272b27", height:  0.05, area:   591, near: [] }, // 5
+    { kind: "water"  , color: "#2062a9", height: -0.05, area:  6833, near: [0, 8] }, // 6
+    { kind: "line"   , color: "#272b27", height:  0.05, area:    27, near: [] }, // 7
+    { kind: "line"   , color: "#272b27", height:  0.05, area:   137, near: [] }, // 8
+    { kind: "roof"   , color: "#c02523", height:  0.22, area:   132, near: [5] }, // 9
+    { kind: "line"   , color: "#272b27", height:  0.05, area:   348, near: [] }, // 10
+    { kind: "tree"   , color: "#246a26", height:  0.51, area:   563, near: [0] }, // 11
+  ],
+  palette: ["#14121c","#38672d","#65b140","#96c771","#15191b","#272b27","#6c6c60","#143d1b","#246a26","#6a965f","#123976","#2062a9","#6791b8","#6a1519","#c02523","#d4675d","#97948c","#c8c3b9","#f4eee2","#2b2738","#4c4658","#7a7088","#a49cb0"],
+  // which region each cell belongs to (0 = paper), run-length encoded
+  labels: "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",
+};
+
+export function build(rnd) {
+  return buildDrawingScene({ ...drawing, labels: unpackLabels(drawing.labels, drawing.width * drawing.height) }, rnd);
+}

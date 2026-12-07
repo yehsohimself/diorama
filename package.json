@@ -1,0 +1,23 @@
+{
+  "name": "diorama",
+  "version": "0.1.0",
+  "description": "Turn a photo of a child's drawing into a pixel-art island you can orbit. Shapes and colours come from the drawing; no image model.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "drawing": "node tools/drawing.mjs",
+    "scene": "node tools/build-scene.mjs",
+    "examples": "node tools/make-examples.mjs",
+    "build": "vite build",
+    "test": "node tools/smoke-test.mjs"
+  },
+  "dependencies": {
+    "@sparkjsdev/spark": "^2.4.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.3.8"
+  }
+}

@@ -1,0 +1,349 @@
+[
+  {
+    "name": "house",
+    "label": "house",
+    "scene": true,
+    "regions": [
+      {
+        "kind": "sun",
+        "color": "#ffd321"
+      },
+      {
+        "kind": "line",
+        "color": "#352c2d"
+      },
+      {
+        "kind": "roof",
+        "color": "#eb3d30"
+      },
+      {
+        "kind": "line",
+        "color": "#352c2d"
+      },
+      {
+        "kind": "tree",
+        "color": "#3a9b47"
+      },
+      {
+        "kind": "wall",
+        "color": "#a0643f"
+      },
+      {
+        "kind": "line",
+        "color": "#352c2d"
+      },
+      {
+        "kind": "line",
+        "color": "#352c2d"
+      },
+      {
+        "kind": "window",
+        "color": "#2e80dd"
+      },
+      {
+        "kind": "trunk",
+        "color": "#a0643f"
+      },
+      {
+        "kind": "line",
+        "color": "#352c2d"
+      },
+      {
+        "kind": "line",
+        "color": "#352c2d"
+      },
+      {
+        "kind": "grass",
+        "color": "#61c053"
+      },
+      {
+        "kind": "line",
+        "color": "#352c2d"
+      },
+      {
+        "kind": "water",
+        "color": "#2e80dd"
+      }
+    ]
+  },
+  {
+    "name": "castle",
+    "label": "castle",
+    "scene": true,
+    "regions": [
+      {
+        "kind": "line",
+        "color": "#23222e"
+      },
+      {
+        "kind": "line",
+        "color": "#23222e"
+      },
+      {
+        "kind": "roof",
+        "color": "#8241a8"
+      },
+      {
+        "kind": "roof",
+        "color": "#8241a8"
+      },
+      {
+        "kind": "line",
+        "color": "#23222e"
+      },
+      {
+        "kind": "wall",
+        "color": "#837f90"
+      },
+      {
+        "kind": "wall",
+        "color": "#837f90"
+      },
+      {
+        "kind": "wall",
+        "color": "#837f90"
+      },
+      {
+        "kind": "line",
+        "color": "#23222e"
+      },
+      {
+        "kind": "line",
+        "color": "#23222e"
+      },
+      {
+        "kind": "line",
+        "color": "#23222e"
+      },
+      {
+        "kind": "wall",
+        "color": "#9e9dae"
+      },
+      {
+        "kind": "line",
+        "color": "#23222e"
+      },
+      {
+        "kind": "line",
+        "color": "#23222e"
+      },
+      {
+        "kind": "water",
+        "color": "#3282e6"
+      },
+      {
+        "kind": "grass",
+        "color": "#61c053"
+      }
+    ]
+  },
+  {
+    "name": "lake",
+    "label": "lake",
+    "scene": true,
+    "regions": [
+      {
+        "kind": "grass",
+        "color": "#65b140"
+      },
+      {
+        "kind": "line",
+        "color": "#272b27"
+      },
+      {
+        "kind": "tree",
+        "color": "#246a26"
+      },
+      {
+        "kind": "line",
+        "color": "#272b27"
+      },
+      {
+        "kind": "line",
+        "color": "#272b27"
+      },
+      {
+        "kind": "water",
+        "color": "#2062a9"
+      },
+      {
+        "kind": "line",
+        "color": "#272b27"
+      },
+      {
+        "kind": "line",
+        "color": "#272b27"
+      },
+      {
+        "kind": "roof",
+        "color": "#c02523"
+      },
+      {
+        "kind": "line",
+        "color": "#272b27"
+      },
+      {
+        "kind": "tree",
+        "color": "#246a26"
+      }
+    ]
+  },
+  {
+    "name": "scribble",
+    "label": "scribble",
+    "scene": true,
+    "regions": [
+      {
+        "kind": "line",
+        "color": "#3f3c45"
+      },
+      {
+        "kind": "line",
+        "color": "#3f3c45"
+      },
+      {
+        "kind": "line",
+        "color": "#3f3c45"
+      },
+      {
+        "kind": "sun",
+        "color": "#ffc504"
+      },
+      {
+        "kind": "sticker",
+        "color": "#e18abb"
+      },
+      {
+        "kind": "sun",
+        "color": "#eaad00"
+      },
+      {
+        "kind": "sun",
+        "color": "#ffc504"
+      },
+      {
+        "kind": "line",
+        "color": "#3f3c45"
+      },
+      {
+        "kind": "line",
+        "color": "#3f3c45"
+      },
+      {
+        "kind": "line",
+        "color": "#3f3c45"
+      },
+      {
+        "kind": "line",
+        "color": "#3f3c45"
+      },
+      {
+        "kind": "line",
+        "color": "#3f3c45"
+      },
+      {
+        "kind": "line",
+        "color": "#3f3c45"
+      },
+      {
+        "kind": "grass",
+        "color": "#64c556"
+      },
+      {
+        "kind": "grass",
+        "color": "#64c556"
+      },
+      {
+        "kind": "grass",
+        "color": "#64c556"
+      }
+    ]
+  },
+  {
+    "name": "street",
+    "label": "street",
+    "scene": true,
+    "regions": [
+      {
+        "kind": "roof",
+        "color": "#f7b92f"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      },
+      {
+        "kind": "roof",
+        "color": "#8441aa"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      },
+      {
+        "kind": "roof",
+        "color": "#ea4d31"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      },
+      {
+        "kind": "roof",
+        "color": "#ea4d31"
+      },
+      {
+        "kind": "wall",
+        "color": "#f7b92f"
+      },
+      {
+        "kind": "wall",
+        "color": "#b4683d"
+      },
+      {
+        "kind": "wall",
+        "color": "#b4683d"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      },
+      {
+        "kind": "path",
+        "color": "#8f909e"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      },
+      {
+        "kind": "grass",
+        "color": "#60b84e"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      },
+      {
+        "kind": "line",
+        "color": "#3e3234"
+      }
+    ]
+  }
+]

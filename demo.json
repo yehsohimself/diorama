@@ -1,0 +1,14 @@
+{
+  "sayfa": "site/index.html",
+  "adimlar": [
+    {"bekle": 3200},
+    {"tikla": ".pick[data-name=\"lake\"]"},
+    {"bekle": 4500},
+    {"tikla": ".pick[data-name=\"street\"]"},
+    {"bekle": 4500},
+    {"tikla": ".pick[data-name=\"castle\"]"},
+    {"bekle": 4500},
+    {"kaydir": 620},
+    {"bekle": 3000}
+  ]
+}

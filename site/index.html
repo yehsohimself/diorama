@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diorama: a child's drawing as a pixel-art island</title>
+<meta name="description" content="Photograph a child's drawing and walk around it as a pixel-art island. Every shape and colour is the child's own; no image model redraws it.">
+<meta property="og:title" content="Diorama: a child's drawing as a pixel-art island">
+<meta property="og:description" content="Photograph a child's drawing and walk around it as a pixel-art island. No image model redraws it.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/index-DT4P9BjD.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BNszplmf.css">
+</head>
+<body>
+<main>
+  <p class="tag">Diorama · v0.1 · open source</p>
+  <h1>Your child's drawing, as an island you can walk around.</h1>
+  <p class="lede">Take a photo of the drawing. Diorama finds the sheet, keeps every shape and colour the child drew, and lifts them into a pixel-art island. No image model redraws anything; the drawing only gets depth.</p>
+
+  <section class="stage pixel" aria-label="Drawing and island">
+    <figure class="paper"><span class="label">The drawing</span><img id="photo" alt="Photo of the selected drawing"></figure>
+    <div class="view" id="view"><span class="label">The island</span><span class="hint">drag to turn</span><div class="status" id="status" role="status"></div></div>
+  </section>
+
+  <div class="picks pixel" id="picks" role="group" aria-label="Drawings">
+    <label class="btn primary own" id="own">Use your own photo<input type="file" accept="image/*" id="file"></label>
+  </div>
+  <ul class="legend" id="legend" aria-label="What each shape was read as"></ul>
+
+  <h2>How it reads a drawing</h2>
+  <div class="grid how">
+    <div><b>1 · Flatten</b><p>It finds the sheet on the table, straightens it and evens out the light.</p></div>
+    <div><b>2 · Colours</b><p>The crayon colours are reduced to at most eight groups. The paper is one of them.</p></div>
+    <div><b>3 · Shapes</b><p>Each patch of one colour is a shape. Blue is water, green grass or a tree, brown and red walls and roofs, dark lines become dark edges.</p></div>
+    <div><b>4 · Depth</b><p>Each shape rises out of the paper by its kind and is drawn in the drawing's own palette by a pixel-art splat renderer.</p></div>
+  </div>
+
+  <h2>Try it on your computer</h2>
+  <ol class="steps">
+    <li>Get the code and install: <code>npm install</code> (Node 20 or newer).</li>
+    <li>Read a drawing: <code>npm run drawing examples/drawings/house.png house</code></li>
+    <li>Bake its island: <code>npm run scene house</code></li>
+    <li>Look at it: <code>npm run dev</code>, then open the address it prints and pick it.</li>
+  </ol>
+  <p>The scene file it writes, <code>scenes/house.js</code>, lists every shape with its kind and height. Change a kind or a height and bake again.</p>
+
+  <h2>Known limits</h2>
+  <ul class="limits">
+    <li>Kinds come from colour only. A blue car becomes a pond; a brown dog becomes a wall.</li>
+    <li>Drawings made of lines with little colour (stick figures) come out as low ridges, hard to read.</li>
+    <li>Tried only on made-up drawings, not on photos of real children's drawings yet.</li>
+    <li>Your photo is processed in this page and never uploaded. Baking took about 5 seconds on the laptop it was tested on; phones are untested.</li>
+  </ul>
+
+  <footer>
+    Built on <a href="https://github.com/cobanov/pixelart-gaussiansplat">pixelart-gaussiansplat</a> by Mert Cobanov (MIT), with thanks; not affiliated.
+    Drawings on this page are made up. · <a href="https://github.com/REPLACE-WITH-OWNER/diorama" id="repo">Source on GitHub</a> · MIT
+  </footer>
+</main>
+</body>
+</html>
